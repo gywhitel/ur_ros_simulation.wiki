@@ -1,2 +1,12 @@
 # ROS robot model
-Robots are described in URDF (Unified Robot Definition Format) files in ROS.
+Robots are described in URDF (Unified Robot Definition Format) files in ROS.  URDF is actually a kind of `.xml` file, which looks like
+
+```xml
+<robot name="robot">
+<link>	... </link>
+<link>	... </link>
+<joint>	... </joint>
+</robot>
+```
+
+ 
