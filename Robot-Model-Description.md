@@ -1,1 +1,1 @@
-Welcome to the ur_ros_simulation wiki!
+# ROS robot model
