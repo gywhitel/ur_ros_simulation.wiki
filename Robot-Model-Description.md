@@ -9,4 +9,4 @@ Robots are described in URDF (Unified Robot Definition Format) files in ROS.  UR
 </robot>
 ```
 
- 
+ Yet using URDF files to define robots can be quite tedious, so XACRO is introduced.
