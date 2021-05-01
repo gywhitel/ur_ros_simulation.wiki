@@ -8,6 +8,6 @@ The wiki pages record how I made the two ROS packages.  The tutorial will be qui
 
 # Contents
 
-1. [ROS, Gazebo overview](./ROS-Gazebo-Overview.md) Some beginners might be confused of ROS, Gazebo, and RViz (at least I was). This page will tell you the difference of the three things and their roles, and provides an overview on what we are going to do (I always think that knowing what to do matters) . After this page you will know what do you need to move your robot in Gazebo (not using MoveIt).
+1. [ROS, Gazebo overview](https://github.com/gywhitel/ur_ros_simulation/wiki) Some beginners might be confused of ROS, Gazebo, and RViz (at least I was). This page will tell you the difference of the three things and their roles, and provides an overview on what we are going to do (I always think that knowing what to do matters) . After this page you will know what do you need to move your robot in Gazebo (not using MoveIt).
 2. [Robot Model Description](./Robot-Model-Description.md)
 3. [What do you need to move your robot in Gazebo ?]()
